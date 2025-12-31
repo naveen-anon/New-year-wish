@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy New Year My Love 💗</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(0,0,0,0.8)),
+    url("https://images.unsplash.com/photo-1549057446-9f5c6ac91a04") no-repeat center/cover;
+    overflow: hidden;
+    color: #fff;
+}
+
+/* Center Content */
+.container {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Romantic Title */
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 4rem;
+    color: #ffb6c1;
+    text-shadow: 0 0 20px #ff69b4;
+    animation: glow 2s infinite alternate;
+}
+
+h2 {
+    margin-top: 10px;
+    font-size: 1.8rem;
+    color: #ffd1dc;
+}
+
+/* Message */
+.message {
+    max-width: 600px;
+    margin-top: 25px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #ffeef4;
+    animation: fadeIn 3s ease;
+}
+
+/* Heart animation */
+.heart {
+    position: absolute;
+    color: #ff4d6d;
+    font-size: 20px;
+    animation: floatUp 6s linear infinite;
+    opacity: 0.8;
+}
+
+/* Button */
+button {
+    margin-top: 30px;
+    padding: 12px 30px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 30px;
+    background: #ff4d6d;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 0 15px #ff4d6d;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff85a2;
+    box-shadow: 0 0 25px #ff85a2;
+}
+
+/* Animations */
+@keyframes glow {
+    from { text-shadow: 0 0 10px #ff69b4; }
+    to { text-shadow: 0 0 30px #ff1493; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(100vh) scale(0.8);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-10vh) scale(1.4);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Happy New Year 💗</h1>
+    <h2>My Dear Wife ❣️</h2>
+
+    <p class="message">
+        Another year with you is another year of magic ✨  
+        Your smile is my peace, your love is my strength,  
+        and your heart is my forever home 💞  
+        <br><br>
+        May this New Year bring us more cuddles,  
+        more laughter, and endless love ❤️  
+        I love you today, tomorrow, and always.
+    </p>
+
+    <button onclick="showLove()">Tap for a Surprise 💖</button>
+</div>
+
+<script>
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💗";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+    heart.style.animationDuration = (Math.random() * 3 + 4) + "s";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+}
+
+setInterval(createHeart, 300);
+
+function showLove() {
+    alert("You are my forever and my always 💞 Happy New Year, my love ❣️");
+}
+</script>
+
+</body>
+</html>
